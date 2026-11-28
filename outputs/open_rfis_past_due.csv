@@ -1,0 +1,14 @@
+rfi_id,subject,discipline,assigned_to,priority,date_submitted,date_required,days_overdue,days_open,cost_impact,schedule_impact_days
+RFI-079,Light fixture type missing in Room 213,Electrical,MEP Engineer,Low,2026-03-23,2026-04-02,211,221,No,0
+RFI-093,RTU-2 curb dimension mismatch,Mechanical,MEP Engineer,Low,2026-04-13,2026-04-23,190,200,No,0
+RFI-124,Fire riser room clearance,Fire Protection,MEP Engineer,Medium,2026-05-13,2026-05-20,163,170,TBD,0
+RFI-122,Smoke damper access at corridor Level 2,Mechanical,MEP Engineer,Low,2026-05-12,2026-05-22,161,171,No,0
+RFI-139,VAV box access clearance in Room 425,Mechanical,MEP Engineer,Medium,2026-05-27,2026-06-03,149,156,Yes,0
+RFI-145,Condensate drain routing at Level 2,Mechanical,MEP Engineer,Medium,2026-06-04,2026-06-11,141,148,No,0
+RFI-155,Exhaust fan EF-1 location,Mechanical,MEP Engineer,Medium,2026-06-15,2026-06-22,130,137,TBD,0
+RFI-158,Sink rough-in height in Room 336,Plumbing,MEP Engineer,Low,2026-06-22,2026-07-02,120,130,TBD,0
+RFI-176,RTU-12 curb dimension mismatch,Mechanical,MEP Engineer,Medium,2026-07-15,2026-07-22,100,107,No,0
+RFI-224,Receptacle heights in Exam 312,Electrical,MEP Engineer,Medium,2026-09-17,2026-09-24,36,43,TBD,0
+RFI-233,Receptacle heights in Exam 118,Electrical,MEP Engineer,Medium,2026-10-02,2026-10-09,21,28,TBD,0
+RFI-243,Receptacle heights in Exam 104,Electrical,MEP Engineer,Low,2026-10-19,2026-10-29,1,11,Yes,0
+RFI-248,Window sill height in Room 334,Architectural,Architect,High,2026-10-26,2026-10-29,1,4,TBD,0

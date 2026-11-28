@@ -1,0 +1,8 @@
+discipline,rfis_answered,avg_days,median_days,max_days,pct_on_time
+Fire Protection,19,11.3,9.0,26,31.6
+Mechanical,37,10.7,10.0,25,27.0
+Electrical,29,9.6,8.0,27,24.1
+Plumbing,12,9.4,9.5,17,41.7
+Architectural,68,7.8,5.0,42,57.4
+Civil,21,6.6,5.0,22,71.4
+Structural,35,5.2,4.0,11,60.0
