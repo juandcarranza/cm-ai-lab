@@ -1,0 +1,20 @@
+subject,rfi_id_first,date_first,status_first,rfi_id_second,date_second,status_second,days_apart,submitted_by_first,submitted_by_second,same_submitter
+Slab on grade joint layout,RFI-007,2025-12-01,Closed,RFI-008,2025-12-01,Closed,0,Redstone Concrete,Apex Steel Erectors,False
+Slab on grade joint layout,RFI-007,2025-12-01,Closed,RFI-012,2025-12-08,Closed,7,Redstone Concrete,Apex Steel Erectors,False
+Slab on grade joint layout,RFI-008,2025-12-01,Closed,RFI-012,2025-12-08,Closed,7,Apex Steel Erectors,Apex Steel Erectors,True
+Water service tie-in location,RFI-019,2025-12-25,Closed,RFI-022,2025-12-30,Closed,5,Granite Civil Contractors,Granite Civil Contractors,True
+Water service tie-in location,RFI-034,2026-01-20,Closed,RFI-035,2026-01-20,Closed,0,Granite Civil Contractors,Granite Civil Contractors,True
+Slab on grade joint layout,RFI-044,2026-02-04,Void,RFI-047,2026-02-09,Closed,5,Apex Steel Erectors,Apex Steel Erectors,True
+Roof screen post connection,RFI-046,2026-02-06,Closed,RFI-051,2026-02-17,Closed,11,Redstone Concrete,Redstone Concrete,True
+Retention basin bottom elevation,RFI-066,2026-03-10,Closed,RFI-072,2026-03-17,Closed,7,Granite Civil Contractors,Granite Civil Contractors,True
+Fire riser room clearance,RFI-104,2026-04-29,Closed,RFI-110,2026-05-04,Closed,5,Sentinel Fire Protection,Sentinel Fire Protection,True
+Fire riser room clearance,RFI-104,2026-04-29,Closed,RFI-118,2026-05-11,Closed,12,Sentinel Fire Protection,Sentinel Fire Protection,True
+Fire riser room clearance,RFI-104,2026-04-29,Closed,RFI-124,2026-05-13,Open,14,Sentinel Fire Protection,Sentinel Fire Protection,True
+Low voltage rough-in for Nurse Station Level 2,RFI-105,2026-04-30,Closed,RFI-113,2026-05-04,Closed,4,BrightLine Electric,BrightLine Electric,True
+Fire riser room clearance,RFI-110,2026-05-04,Closed,RFI-118,2026-05-11,Closed,7,Sentinel Fire Protection,Sentinel Fire Protection,True
+Fire riser room clearance,RFI-110,2026-05-04,Closed,RFI-124,2026-05-13,Open,9,Sentinel Fire Protection,Sentinel Fire Protection,True
+Roof parapet flashing detail,RFI-117,2026-05-07,Closed,RFI-125,2026-05-13,Closed,6,General Contractor (self-perform),Keystone Drywall & Framing,False
+Fire riser room clearance,RFI-118,2026-05-11,Closed,RFI-124,2026-05-13,Open,2,Sentinel Fire Protection,Sentinel Fire Protection,True
+Roof parapet flashing detail,RFI-188,2026-08-07,Closed,RFI-190,2026-08-10,Closed,3,Desert Finish Interiors,General Contractor (self-perform),False
+Ceiling height conflict in Room 215,RFI-189,2026-08-10,Closed,RFI-199,2026-08-19,Closed,9,General Contractor (self-perform),General Contractor (self-perform),True
+Roof parapet flashing detail,RFI-190,2026-08-10,Closed,RFI-206,2026-08-24,Void,14,General Contractor (self-perform),Vantage Glass & Glazing,False
