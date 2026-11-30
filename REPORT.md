@@ -75,3 +75,42 @@ Full list: `outputs/open_rfis_past_due.csv` and `outputs/past_due_by_assigned_to
 The average is about 20 RFIs a month. Volume rose from spring 2026 and peaked in May, which likely lines up with MEP rough-in and interior work. That is the same work where answers are slowest.
 
 Full table: `outputs/rfis_per_month.csv`.
+
+## 4. Answer quality: follow-up RFIs ("rework rate")
+
+**Question:** Is the fastest responder also the most accurate?
+**Script:** `rework_rate.py`
+
+**Definition.** A **follow-up** is an RFI with the same subject as an earlier *Closed* RFI, submitted 0–30 calendar days after that earlier RFI was answered. The earlier RFI then counts as having **led to a follow-up**. **Rework rate** = RFIs that led to a follow-up ÷ RFIs answered.
+
+**Judgment calls**
+- Void RFIs are left out completely. Durations are calendar days.
+- Subjects must match exactly, ignoring capitalization and extra spaces. This is the same rule as the duplicate check.
+- An RFI submitted *before* the earlier one was answered is **not** a follow-up. There are 13 such pairs. They are duplicates asked while waiting, not evidence of a weak answer.
+- **Only RFIs answered by 9/30/2026 count (203 of 221).** The other 18 had not yet had a full 30 days in which a follow-up could appear before the 10/30 export. To keep the comparison fair, average days are calculated on the same 203 RFIs. As a result, the Architect, MEP and Owner averages differ slightly from Section 1.
+- If one follow-up matches two earlier RFIs, **both** earlier RFIs are marked. This happens in 3 cases.
+- Follow-ups from a different subcontractor still count. There are 4 such pairs, marked `same_submitter = False` in `outputs/followup_pairs.csv`.
+- In every pair, the follow-up went to the same responder as the earlier RFI.
+
+![Speed vs. rework rate by responder](outputs/speed_vs_rework_by_responder.png)
+
+| Assigned to | RFIs answered (by 9/30) | Led to a follow-up | Rework rate | Average days | Speed rank | Rework rank (1 = least) |
+|---|---|---|---|---|---|---|
+| Structural Engineer | 33 | 5 | 15.2% | 5.0 | 1 | 4 |
+| Civil Engineer | 21 | 6 | 28.6% | 6.6 | 2 | 5 |
+| Architect | 56 | 3 | 5.4% | 7.2 | 3 | 3 |
+| MEP Engineer | 86 | 4 | 4.7% | 10.2 | 4 | 2 |
+| Owner | 7 | 0 | 0.0% | 13.7 | 5 | 1 |
+| **All responders** | **203** | **18** | **8.9%** | **8.3** | | |
+
+**Findings**
+- **No. The fastest responders have the most rework.** The Structural Engineer (5.0 days) and Civil Engineer (6.6 days) answer fastest, but 15% and 29% of their answers led to a follow-up. The Architect and MEP Engineer are slower but have rework rates of only about 5%. Across the five responders, faster answers line up with more rework.
+- **Civil's rate comes mostly from a few repeating questions.** "Water service tie-in location" was asked 5 times between December and January, and 3 of Civil's 6 flagged RFIs belong to that chain. "Retention basin bottom elevation" accounts for 2 more. Fixing that issue once, for example with a coordination meeting or a revised sheet, would likely have saved several RFIs.
+- **Most rework happened early in the project.** 11 of the 18 flagged RFIs were answered before April 2026, during sitework and structure.
+- **The MEP Engineer's low rate doesn't settle the case against them.** MEP is the slowest of the design engineers and holds 12 of the 13 past-due open RFIs (Section 2). A slow answer that never arrives cannot produce a follow-up.
+
+**Cautions**
+- The counts are small (18 flagged RFIs in total, and the Owner answered only 7). One repeating issue can move a responder's rate by 10 points or more.
+- Matching on the subject line is a rough proxy. A repeated subject can be a new location or a scope change, not a poor answer. Different wording of the same question is missed. Review `outputs/followup_pairs.csv` before drawing conclusions about any one firm.
+
+Full tables: `outputs/rework_rate_by_assigned_to.csv`, `outputs/followup_pairs.csv` (each matched pair) and `outputs/rework_rfi_detail.csv` (every closed RFI, with its follow-up flag).

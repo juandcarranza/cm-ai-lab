@@ -1,0 +1,7 @@
+assigned_to,rfis_answered,led_to_followup,rework_rate_pct,avg_days_to_answer,median_days_to_answer,speed_rank,rework_rank,total_closed_incl_after_9_30
+Structural Engineer,33,5,15.2,5.0,4.0,1,4,33
+Civil Engineer,21,6,28.6,6.6,5.0,2,5,21
+Architect,56,3,5.4,7.2,5.0,3,3,66
+MEP Engineer,86,4,4.7,10.2,9.0,4,2,93
+Owner,7,0,0.0,13.7,9.0,5,1,8
+All responders,203,18,8.9,8.3,6.0,,,221

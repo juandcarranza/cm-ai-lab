@@ -1,0 +1,222 @@
+rfi_id,subject,assigned_to,date_submitted,date_answered,days_to_answer,full_window,led_to_followup
+RFI-001,Roof parapet flashing detail,Architect,2025-11-14,2025-11-21,7,True,False
+RFI-002,Deck opening reinforcement at Level 2,Structural Engineer,2025-11-17,2025-11-26,9,True,False
+RFI-003,Curb ramp detail at drop-off canopy,Civil Engineer,2025-11-19,2025-11-25,6,True,False
+RFI-004,Embed plate location conflict at grid C/8,Structural Engineer,2025-11-24,2025-11-28,4,True,False
+RFI-005,Window sill height in Room 229,Architect,2025-11-25,2025-11-28,3,True,False
+RFI-006,Finish schedule missing for Room 437,Architect,2025-12-01,2025-12-10,9,True,False
+RFI-007,Slab on grade joint layout,Structural Engineer,2025-12-01,2025-12-05,4,True,True
+RFI-008,Slab on grade joint layout,Structural Engineer,2025-12-01,2025-12-05,4,True,True
+RFI-009,Roof drain overflow routing,MEP Engineer,2025-12-04,2025-12-15,11,True,False
+RFI-010,Roof screen post connection,Structural Engineer,2025-12-05,2025-12-08,3,True,False
+RFI-011,Retention basin bottom elevation,Civil Engineer,2025-12-08,2025-12-11,3,True,True
+RFI-012,Slab on grade joint layout,Structural Engineer,2025-12-08,2025-12-09,1,True,False
+RFI-013,Water service tie-in location,Civil Engineer,2025-12-08,2025-12-12,4,True,True
+RFI-014,Storm drain invert conflict at CB-6,Civil Engineer,2025-12-10,2025-12-12,2,True,True
+RFI-015,Existing utility found during excavation near grid A/4,Civil Engineer,2025-12-12,2025-12-17,5,True,False
+RFI-016,Footing size change at grid D/8,Structural Engineer,2025-12-22,2025-12-26,4,True,False
+RFI-017,Site lighting pole base detail,Civil Engineer,2025-12-23,2025-12-28,5,True,False
+RFI-018,Storm drain invert conflict at CB-9,Civil Engineer,2025-12-25,2026-01-02,8,True,False
+RFI-019,Water service tie-in location,Civil Engineer,2025-12-25,2026-01-01,7,True,True
+RFI-020,Existing utility found during excavation near grid G/1,Civil Engineer,2025-12-25,2026-01-08,14,True,False
+RFI-021,ADA ramp slope at main entry walk,Civil Engineer,2025-12-30,2026-01-05,6,True,False
+RFI-022,Water service tie-in location,Civil Engineer,2025-12-30,2026-01-02,3,True,True
+RFI-023,Casework elevation clarification in Exam 421,Architect,2026-01-01,2026-01-04,3,True,False
+RFI-024,Retention basin bottom elevation,Civil Engineer,2026-01-02,2026-01-24,22,True,False
+RFI-025,Slab edge detail at Stair 1,Structural Engineer,2026-01-02,2026-01-07,5,True,False
+RFI-028,Storm drain invert conflict at CB-6,Civil Engineer,2026-01-05,2026-01-08,3,True,False
+RFI-029,Deck opening reinforcement at Level 3,Structural Engineer,2026-01-05,2026-01-07,2,True,False
+RFI-030,Curb ramp detail at drop-off canopy,Civil Engineer,2026-01-06,2026-01-12,6,True,False
+RFI-031,Roof parapet flashing detail,Architect,2026-01-14,2026-01-18,4,True,False
+RFI-032,VAV box access clearance in Room 331,MEP Engineer,2026-01-16,2026-02-02,17,True,False
+RFI-033,Window sill height in Room 224,Architect,2026-01-19,2026-01-25,6,True,False
+RFI-034,Water service tie-in location,Civil Engineer,2026-01-20,2026-01-31,11,True,False
+RFI-035,Water service tie-in location,Civil Engineer,2026-01-20,2026-01-23,3,True,False
+RFI-036,Deck opening reinforcement at Level 4,Structural Engineer,2026-01-21,2026-01-31,10,True,False
+RFI-037,Finish schedule missing for Room 217,Architect,2026-01-26,2026-02-03,8,True,False
+RFI-038,Slab edge detail at Stair 3,Structural Engineer,2026-01-29,2026-02-02,4,True,False
+RFI-039,Deck opening reinforcement at Level 2,Structural Engineer,2026-01-29,2026-02-01,3,True,False
+RFI-040,Restroom accessory mounting heights Level 2,Architect,2026-01-30,2026-02-05,6,True,False
+RFI-041,Moment connection detail at grid F/1,Structural Engineer,2026-01-30,2026-02-03,4,True,False
+RFI-042,Signage package scope confirmation,Owner,2026-01-30,2026-02-08,9,True,False
+RFI-043,Footing size change at grid F/8,Structural Engineer,2026-02-02,2026-02-08,6,True,False
+RFI-045,Storm drain invert conflict at CB-7,Civil Engineer,2026-02-05,2026-02-09,4,True,False
+RFI-046,Roof screen post connection,Structural Engineer,2026-02-06,2026-02-10,4,True,True
+RFI-047,Slab on grade joint layout,Structural Engineer,2026-02-09,2026-02-11,2,True,False
+RFI-048,Storefront head detail at Level Roof,Architect,2026-02-10,2026-02-14,4,True,False
+RFI-049,Ceiling height conflict in Room 122,Architect,2026-02-11,2026-02-19,8,True,False
+RFI-050,Exterior panel joint layout at Level 2,Architect,2026-02-16,2026-02-22,6,True,False
+RFI-051,Roof screen post connection,Structural Engineer,2026-02-17,2026-02-28,11,True,True
+RFI-052,Door hardware set for Door 404B,Architect,2026-02-20,2026-03-02,10,True,False
+RFI-053,Exhaust fan EF-12 location,MEP Engineer,2026-02-23,2026-03-05,10,True,False
+RFI-054,Footing size change at grid B/1,Structural Engineer,2026-02-24,2026-02-26,2,True,False
+RFI-055,Slab edge detail at Stair 1,Structural Engineer,2026-02-24,2026-03-05,9,True,True
+RFI-056,Low voltage rough-in for Nurse Station Level 3,MEP Engineer,2026-02-25,2026-03-11,14,True,False
+RFI-058,Missing beam size at Level 1 grid G/5,Structural Engineer,2026-03-02,2026-03-06,4,True,False
+RFI-059,Column base plate anchor rod pattern at grid F/5,Structural Engineer,2026-03-05,2026-03-13,8,True,False
+RFI-060,Footing size change at grid A/2,Structural Engineer,2026-03-05,2026-03-09,4,True,False
+RFI-061,Casework elevation clarification in Exam 426,Architect,2026-03-05,2026-03-15,10,True,False
+RFI-062,ADA ramp slope at main entry walk,Civil Engineer,2026-03-05,2026-03-09,4,True,False
+RFI-063,Window sill height in Room 127,Architect,2026-03-09,2026-03-11,2,True,False
+RFI-064,Roof parapet flashing detail,Architect,2026-03-09,2026-03-24,15,True,False
+RFI-065,Slab edge detail at Stair 3,Structural Engineer,2026-03-10,2026-03-15,5,True,False
+RFI-066,Retention basin bottom elevation,Civil Engineer,2026-03-10,2026-03-15,5,True,True
+RFI-067,Window sill height in Room 425,Architect,2026-03-10,2026-03-14,4,True,False
+RFI-068,Curb ramp detail at drop-off canopy,Civil Engineer,2026-03-13,2026-03-22,9,True,False
+RFI-069,Door hardware set for Door 414A,Architect,2026-03-13,2026-03-18,5,True,False
+RFI-070,Restroom accessory mounting heights Level 3,Architect,2026-03-13,2026-03-17,4,True,False
+RFI-071,Slab on grade joint layout,Structural Engineer,2026-03-16,2026-03-21,5,True,False
+RFI-072,Retention basin bottom elevation,Civil Engineer,2026-03-17,2026-03-26,9,True,False
+RFI-073,Moment connection detail at grid C/2,Structural Engineer,2026-03-19,2026-03-24,5,True,False
+RFI-074,Roof screen post connection,Structural Engineer,2026-03-19,2026-03-25,6,True,False
+RFI-075,Ceiling height conflict in Room 219,Architect,2026-03-23,2026-04-04,12,True,False
+RFI-076,Owner-furnished equipment dimensions for Imaging Room 205,Owner,2026-03-23,2026-04-19,27,True,False
+RFI-077,Restroom accessory mounting heights Level 1,Architect,2026-03-23,2026-03-27,4,True,False
+RFI-078,Slab edge detail at Stair 1,Structural Engineer,2026-03-23,2026-03-31,8,True,False
+RFI-080,Deck opening reinforcement at Level 3,Structural Engineer,2026-03-25,2026-03-30,5,True,False
+RFI-081,Column base plate anchor rod pattern at grid C/3,Structural Engineer,2026-03-26,2026-03-28,2,True,False
+RFI-083,Door hardware set for Door 225B,Architect,2026-04-01,2026-04-10,9,True,False
+RFI-084,Standpipe location at Stair 1,MEP Engineer,2026-04-03,2026-04-17,14,True,True
+RFI-085,Ceiling height conflict in Room 425,Architect,2026-04-06,2026-04-11,5,True,False
+RFI-086,Standpipe location at Stair 2,MEP Engineer,2026-04-06,2026-04-16,10,True,False
+RFI-087,Fire alarm device spacing in Corridor Level 1,MEP Engineer,2026-04-07,2026-04-15,8,True,False
+RFI-088,Light fixture type missing in Room 311,MEP Engineer,2026-04-08,2026-04-14,6,True,False
+RFI-089,Owner-selected finish confirmation for Lobby,Owner,2026-04-09,2026-04-13,4,True,False
+RFI-090,Conduit routing through shear wall at grid C/8,MEP Engineer,2026-04-13,2026-04-18,5,True,False
+RFI-091,Light fixture type missing in Room 136,MEP Engineer,2026-04-13,2026-04-17,4,True,False
+RFI-092,VAV box access clearance in Room 311,MEP Engineer,2026-04-13,2026-04-18,5,True,False
+RFI-094,Generator pad location,MEP Engineer,2026-04-15,2026-04-26,11,True,False
+RFI-095,Casework elevation clarification in Exam 213,Architect,2026-04-22,2026-04-26,4,True,False
+RFI-096,Conduit routing through shear wall at grid H/5,MEP Engineer,2026-04-23,2026-05-03,10,True,False
+RFI-098,Sprinkler head spacing at soffit near Room 222,MEP Engineer,2026-04-27,2026-05-05,8,True,False
+RFI-099,Diffuser layout conflict with lights in Room 410,MEP Engineer,2026-04-27,2026-05-13,16,True,False
+RFI-100,Fire alarm device spacing in Corridor Level Roof,MEP Engineer,2026-04-28,2026-05-03,5,True,False
+RFI-101,Wall type at corridor near Room 337,Architect,2026-04-28,2026-05-07,9,True,False
+RFI-102,Condensate drain routing at Level 3,MEP Engineer,2026-04-28,2026-05-02,4,True,False
+RFI-103,Standpipe location at Stair 1,MEP Engineer,2026-04-28,2026-05-01,3,True,False
+RFI-104,Fire riser room clearance,MEP Engineer,2026-04-29,2026-05-24,25,True,False
+RFI-105,Low voltage rough-in for Nurse Station Level 2,MEP Engineer,2026-04-30,2026-05-07,7,True,False
+RFI-106,VAV box access clearance in Room 103,MEP Engineer,2026-04-30,2026-05-02,2,True,False
+RFI-107,Low voltage rough-in for Nurse Station Level 3,MEP Engineer,2026-04-30,2026-05-15,15,True,False
+RFI-108,Deck opening reinforcement at Level Roof,Structural Engineer,2026-05-01,2026-05-08,7,True,False
+RFI-109,VAV box access clearance in Room 123,MEP Engineer,2026-05-01,2026-05-09,8,True,False
+RFI-110,Fire riser room clearance,MEP Engineer,2026-05-04,2026-05-17,13,True,False
+RFI-111,Finish schedule missing for Room 425,Architect,2026-05-04,2026-06-05,32,True,False
+RFI-112,Conduit routing through shear wall at grid C/7,MEP Engineer,2026-05-04,2026-05-18,14,True,False
+RFI-113,Low voltage rough-in for Nurse Station Level 2,MEP Engineer,2026-05-04,2026-05-12,8,True,False
+RFI-114,Smoke damper access at corridor Level 1,MEP Engineer,2026-05-04,2026-05-09,5,True,False
+RFI-115,Restroom accessory mounting heights Level 3,Architect,2026-05-07,2026-05-13,6,True,False
+RFI-116,Wall type at corridor near Room 202,Architect,2026-05-07,2026-05-08,1,True,False
+RFI-117,Roof parapet flashing detail,Architect,2026-05-07,2026-05-12,5,True,True
+RFI-118,Fire riser room clearance,MEP Engineer,2026-05-11,2026-06-06,26,True,False
+RFI-119,Sprinkler head spacing at soffit near Room 102,MEP Engineer,2026-05-11,2026-05-16,5,True,False
+RFI-120,Diffuser layout conflict with lights in Room 227,MEP Engineer,2026-05-12,2026-05-26,14,True,False
+RFI-121,Storefront head detail at Level 3,Architect,2026-05-12,2026-05-18,6,True,True
+RFI-123,Slab edge detail at Stair 2,Structural Engineer,2026-05-13,2026-05-17,4,True,False
+RFI-125,Roof parapet flashing detail,Architect,2026-05-13,2026-05-17,4,True,False
+RFI-126,Storefront head detail at Level 4,Architect,2026-05-14,2026-05-18,4,True,False
+RFI-127,Diffuser layout conflict with lights in Room 110,MEP Engineer,2026-05-18,2026-05-21,3,True,False
+RFI-128,Receptacle heights in Exam 318,MEP Engineer,2026-05-18,2026-05-24,6,True,False
+RFI-129,Floor drain location at Level Roof restroom,MEP Engineer,2026-05-18,2026-06-02,15,True,False
+RFI-130,Sanitary line slope conflict at grid G/8,MEP Engineer,2026-05-18,2026-05-23,5,True,False
+RFI-131,Floor drain location at Level 3 restroom,MEP Engineer,2026-05-18,2026-05-27,9,True,False
+RFI-132,Sprinkler main routing conflict at Level Roof,MEP Engineer,2026-05-18,2026-05-27,9,True,False
+RFI-134,Duct routing conflict with beam at Level 3 grid D/3,MEP Engineer,2026-05-19,2026-06-06,18,True,False
+RFI-135,Light fixture type missing in Room 321,MEP Engineer,2026-05-20,2026-05-30,10,True,True
+RFI-136,Missing beam size at Level 2 grid E/7,Structural Engineer,2026-05-25,2026-05-29,4,True,False
+RFI-137,Owner-furnished equipment dimensions for Imaging Room 328,Owner,2026-05-25,2026-06-07,13,True,False
+RFI-138,Casework elevation clarification in Exam 109,Architect,2026-05-26,2026-06-09,14,True,False
+RFI-140,Exterior panel joint layout at Level 3,Architect,2026-05-29,2026-06-03,5,True,False
+RFI-141,VAV box access clearance in Room 132,MEP Engineer,2026-06-01,2026-06-16,15,True,False
+RFI-142,Finish schedule missing for Room 326,Architect,2026-06-01,2026-06-05,4,True,False
+RFI-144,Storefront head detail at Level 3,Architect,2026-06-03,2026-06-08,5,True,False
+RFI-147,Finish schedule missing for Room 211,Architect,2026-06-08,2026-07-02,24,True,False
+RFI-148,Smoke damper access at corridor Level 2,MEP Engineer,2026-06-08,2026-06-14,6,True,True
+RFI-149,VAV box access clearance in Room 102,MEP Engineer,2026-06-09,2026-06-24,15,True,False
+RFI-150,Smoke damper access at corridor Level Roof,MEP Engineer,2026-06-11,2026-06-16,5,True,False
+RFI-151,Standpipe location at Stair 3,MEP Engineer,2026-06-11,2026-06-15,4,True,False
+RFI-152,Deck opening reinforcement at Level 4,Structural Engineer,2026-06-12,2026-06-18,6,True,False
+RFI-153,Duct routing conflict with beam at Level Roof grid A/5,MEP Engineer,2026-06-12,2026-06-26,14,True,False
+RFI-154,Sprinkler head spacing at soffit near Room 308,MEP Engineer,2026-06-15,2026-06-21,6,True,False
+RFI-156,Light fixture type missing in Room 321,MEP Engineer,2026-06-18,2026-07-01,13,True,False
+RFI-157,Receptacle heights in Exam 114,MEP Engineer,2026-06-19,2026-07-01,12,True,False
+RFI-159,Owner IT room equipment layout,Owner,2026-06-22,2026-06-29,7,True,False
+RFI-160,Duct routing conflict with beam at Level 1 grid B/4,MEP Engineer,2026-06-22,2026-06-27,5,True,False
+RFI-161,Smoke damper access at corridor Level 4,MEP Engineer,2026-06-22,2026-07-17,25,True,False
+RFI-162,Water heater WH-1 access,MEP Engineer,2026-06-23,2026-07-09,16,True,False
+RFI-163,Smoke damper access at corridor Level 2,MEP Engineer,2026-06-24,2026-07-01,7,True,False
+RFI-164,Generator pad location,MEP Engineer,2026-06-24,2026-07-02,8,True,False
+RFI-165,Wall type at corridor near Room 117,Architect,2026-06-29,2026-07-04,5,True,False
+RFI-166,Floor drain location at Level 2 restroom,MEP Engineer,2026-06-30,2026-07-10,10,True,False
+RFI-167,Exhaust fan EF-5 location,MEP Engineer,2026-07-02,2026-07-14,12,True,False
+RFI-168,Roof drain overflow routing,MEP Engineer,2026-07-06,2026-07-23,17,True,False
+RFI-170,Door hardware set for Door 306B,Architect,2026-07-08,2026-07-24,16,True,False
+RFI-171,Sprinkler main routing conflict at Level 2,MEP Engineer,2026-07-10,2026-07-23,13,True,True
+RFI-172,Fire alarm device spacing in Corridor Level 2,MEP Engineer,2026-07-13,2026-07-22,9,True,False
+RFI-173,Medical gas outlet count in Exam 205,MEP Engineer,2026-07-13,2026-07-24,11,True,False
+RFI-174,Fire riser room clearance,MEP Engineer,2026-07-13,2026-07-20,7,True,False
+RFI-175,Owner-furnished equipment dimensions for Imaging Room 317,Owner,2026-07-15,2026-07-23,8,True,False
+RFI-177,Duct routing conflict with beam at Level 1 grid D/8,MEP Engineer,2026-07-20,2026-07-28,8,True,False
+RFI-178,Sprinkler main routing conflict at Level 4,MEP Engineer,2026-07-20,2026-07-29,9,True,False
+RFI-179,VAV box access clearance in Room 304,MEP Engineer,2026-07-21,2026-07-28,7,True,False
+RFI-180,Low voltage rough-in for Nurse Station Level 1,MEP Engineer,2026-07-22,2026-07-28,6,True,False
+RFI-181,Sanitary line slope conflict at grid H/8,MEP Engineer,2026-07-23,2026-07-28,5,True,False
+RFI-182,Water heater WH-2 access,MEP Engineer,2026-07-24,2026-07-31,7,True,False
+RFI-183,Receptacle heights in Exam 112,MEP Engineer,2026-07-24,2026-08-13,20,True,False
+RFI-184,Conduit routing through shear wall at grid C/3,MEP Engineer,2026-07-27,2026-08-03,7,True,False
+RFI-185,Duct routing conflict with beam at Level 3 grid H/8,MEP Engineer,2026-07-27,2026-08-05,9,True,False
+RFI-186,Light fixture type missing in Room 134,MEP Engineer,2026-07-30,2026-08-05,6,True,False
+RFI-187,Standpipe location at Stair 1,MEP Engineer,2026-08-03,2026-08-24,21,True,False
+RFI-188,Roof parapet flashing detail,Architect,2026-08-07,2026-08-13,6,True,False
+RFI-189,Ceiling height conflict in Room 215,Architect,2026-08-10,2026-08-18,8,True,True
+RFI-190,Roof parapet flashing detail,Architect,2026-08-10,2026-08-14,4,True,False
+RFI-191,Sprinkler head spacing at soffit near Room 217,MEP Engineer,2026-08-10,2026-08-15,5,True,False
+RFI-192,Restroom accessory mounting heights Level 1,Architect,2026-08-10,2026-09-08,29,True,False
+RFI-193,Owner-selected finish confirmation for Lobby,Owner,2026-08-10,2026-09-07,28,True,False
+RFI-194,VAV box access clearance in Room 315,MEP Engineer,2026-08-11,2026-08-23,12,True,False
+RFI-195,Sprinkler main routing conflict at Level 2,MEP Engineer,2026-08-11,2026-08-21,10,True,False
+RFI-196,Diffuser layout conflict with lights in Room 207,MEP Engineer,2026-08-12,2026-08-21,9,True,False
+RFI-197,Fire alarm device spacing in Corridor Level Roof,MEP Engineer,2026-08-13,2026-08-23,10,True,False
+RFI-199,Ceiling height conflict in Room 215,Architect,2026-08-19,2026-08-23,4,True,False
+RFI-200,Ceiling height conflict in Room 237,Architect,2026-08-19,2026-08-23,4,True,False
+RFI-201,VAV box access clearance in Room 116,MEP Engineer,2026-08-20,2026-09-04,15,True,False
+RFI-202,Exhaust fan EF-12 location,MEP Engineer,2026-08-20,2026-09-03,14,True,False
+RFI-203,Storefront head detail at Level 4,Architect,2026-08-21,2026-08-29,8,True,False
+RFI-204,Duct routing conflict with beam at Level Roof grid F/8,MEP Engineer,2026-08-24,2026-09-15,22,True,False
+RFI-205,Duct routing conflict with beam at Level 1 grid B/6,MEP Engineer,2026-08-24,2026-08-30,6,True,False
+RFI-207,Sanitary line slope conflict at grid D/1,MEP Engineer,2026-08-24,2026-08-27,3,True,False
+RFI-208,Storefront head detail at Level 1,Architect,2026-08-24,2026-08-29,5,True,False
+RFI-209,Sprinkler main routing conflict at Level Roof,MEP Engineer,2026-08-31,2026-09-08,8,True,False
+RFI-210,Receptacle heights in Exam 316,MEP Engineer,2026-08-31,2026-09-08,8,True,False
+RFI-211,Owner IT room equipment layout,Owner,2026-08-31,2026-10-12,42,False,False
+RFI-212,Casework elevation clarification in Exam 406,Architect,2026-08-31,2026-09-03,3,True,False
+RFI-213,Generator pad location,MEP Engineer,2026-08-31,2026-09-13,13,True,False
+RFI-214,Ceiling height conflict in Room 328,Architect,2026-09-03,2026-09-06,3,True,False
+RFI-215,Exterior panel joint layout at Level 1,Architect,2026-09-04,2026-09-07,3,True,False
+RFI-216,Fire alarm device spacing in Corridor Level 3,MEP Engineer,2026-09-04,2026-09-08,4,True,False
+RFI-217,Ceiling height conflict in Room 129,Architect,2026-09-04,2026-09-06,2,True,False
+RFI-218,Window sill height in Room 138,Architect,2026-09-07,2026-09-18,11,True,False
+RFI-219,Duct routing conflict with beam at Level 2 grid G/7,MEP Engineer,2026-09-07,2026-09-22,15,True,False
+RFI-220,Storefront head detail at Level 2,Architect,2026-09-08,2026-09-13,5,True,False
+RFI-221,Light fixture type missing in Room 225,MEP Engineer,2026-09-11,2026-09-19,8,True,False
+RFI-222,Restroom accessory mounting heights Level Roof,Architect,2026-09-15,2026-09-20,5,True,False
+RFI-223,Condensate drain routing at Level 3,MEP Engineer,2026-09-15,2026-10-05,20,False,False
+RFI-225,Roof parapet flashing detail,Architect,2026-09-17,2026-09-23,6,True,False
+RFI-226,Exterior panel joint layout at Level Roof,Architect,2026-09-18,2026-09-20,2,True,False
+RFI-227,Wall type at corridor near Room 337,Architect,2026-09-22,2026-09-29,7,True,False
+RFI-228,Ceiling height conflict in Room 237,Architect,2026-09-28,2026-10-04,6,False,False
+RFI-229,Fire riser room clearance,MEP Engineer,2026-09-28,2026-10-16,18,False,False
+RFI-230,Door hardware set for Door 225B,Architect,2026-09-29,2026-10-02,3,False,False
+RFI-231,Casework elevation clarification in Exam 238,Architect,2026-09-30,2026-10-14,14,False,False
+RFI-232,Exhaust fan EF-6 location,MEP Engineer,2026-10-02,2026-10-15,13,False,False
+RFI-234,Condensate drain routing at Level 2,MEP Engineer,2026-10-05,2026-10-10,5,False,False
+RFI-235,Window sill height in Room 435,Architect,2026-10-05,2026-10-12,7,False,False
+RFI-236,Panel 6L location conflict with door swing,MEP Engineer,2026-10-05,2026-10-10,5,False,False
+RFI-237,Condensate drain routing at Level 1,MEP Engineer,2026-10-05,2026-10-18,13,False,False
+RFI-238,Window sill height in Room 115,Architect,2026-10-06,2026-10-18,12,False,False
+RFI-239,Wall type at corridor near Room 427,Architect,2026-10-08,2026-10-13,5,False,False
+RFI-240,Exterior panel joint layout at Level 3,Architect,2026-10-09,2026-10-13,4,False,False
+RFI-241,RTU-7 curb dimension mismatch,MEP Engineer,2026-10-12,2026-10-15,3,False,False
+RFI-242,Wall type at corridor near Room 119,Architect,2026-10-14,2026-10-16,2,False,False
+RFI-244,Window sill height in Room 312,Architect,2026-10-19,2026-10-22,3,False,False
+RFI-247,Door hardware set for Door 428A,Architect,2026-10-26,2026-10-30,4,False,False
