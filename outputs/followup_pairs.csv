@@ -1,0 +1,22 @@
+subject,assigned_to,rfi_id_earlier,submitted_by_earlier,date_answered_earlier,rfi_id_later,submitted_by_later,date_submitted_later,status_later,days_after_answer,same_submitter,same_responder
+Slab on grade joint layout,Structural Engineer,RFI-007,Redstone Concrete,2025-12-05,RFI-012,Apex Steel Erectors,2025-12-08,Closed,3,False,True
+Slab on grade joint layout,Structural Engineer,RFI-008,Apex Steel Erectors,2025-12-05,RFI-012,Apex Steel Erectors,2025-12-08,Closed,3,True,True
+Retention basin bottom elevation,Civil Engineer,RFI-011,Granite Civil Contractors,2025-12-11,RFI-024,Granite Civil Contractors,2026-01-02,Closed,22,True,True
+Water service tie-in location,Civil Engineer,RFI-013,Granite Civil Contractors,2025-12-12,RFI-019,Granite Civil Contractors,2025-12-25,Closed,13,True,True
+Water service tie-in location,Civil Engineer,RFI-013,Granite Civil Contractors,2025-12-12,RFI-022,Granite Civil Contractors,2025-12-30,Closed,18,True,True
+Storm drain invert conflict at CB-6,Civil Engineer,RFI-014,Granite Civil Contractors,2025-12-12,RFI-028,Granite Civil Contractors,2026-01-05,Closed,24,True,True
+Water service tie-in location,Civil Engineer,RFI-019,Granite Civil Contractors,2026-01-01,RFI-034,Granite Civil Contractors,2026-01-20,Closed,19,True,True
+Water service tie-in location,Civil Engineer,RFI-019,Granite Civil Contractors,2026-01-01,RFI-035,Granite Civil Contractors,2026-01-20,Closed,19,True,True
+Water service tie-in location,Civil Engineer,RFI-022,Granite Civil Contractors,2026-01-02,RFI-034,Granite Civil Contractors,2026-01-20,Closed,18,True,True
+Water service tie-in location,Civil Engineer,RFI-022,Granite Civil Contractors,2026-01-02,RFI-035,Granite Civil Contractors,2026-01-20,Closed,18,True,True
+Roof screen post connection,Structural Engineer,RFI-046,Redstone Concrete,2026-02-10,RFI-051,Redstone Concrete,2026-02-17,Closed,7,True,True
+Roof screen post connection,Structural Engineer,RFI-051,Redstone Concrete,2026-02-28,RFI-074,Redstone Concrete,2026-03-19,Closed,19,True,True
+Slab edge detail at Stair 1,Structural Engineer,RFI-055,Redstone Concrete,2026-03-05,RFI-078,Apex Steel Erectors,2026-03-23,Closed,18,False,True
+Retention basin bottom elevation,Civil Engineer,RFI-066,Granite Civil Contractors,2026-03-15,RFI-072,Granite Civil Contractors,2026-03-17,Closed,2,True,True
+Standpipe location at Stair 1,MEP Engineer,RFI-084,Sentinel Fire Protection,2026-04-17,RFI-103,Sentinel Fire Protection,2026-04-28,Closed,11,True,True
+Roof parapet flashing detail,Architect,RFI-117,General Contractor (self-perform),2026-05-12,RFI-125,Keystone Drywall & Framing,2026-05-13,Closed,1,False,True
+Storefront head detail at Level 3,Architect,RFI-121,Keystone Drywall & Framing,2026-05-18,RFI-144,Desert Finish Interiors,2026-06-03,Closed,16,False,True
+Light fixture type missing in Room 321,MEP Engineer,RFI-135,BrightLine Electric,2026-05-30,RFI-156,BrightLine Electric,2026-06-18,Closed,19,True,True
+Smoke damper access at corridor Level 2,MEP Engineer,RFI-148,Summit Mechanical,2026-06-14,RFI-163,Summit Mechanical,2026-06-24,Closed,10,True,True
+Sprinkler main routing conflict at Level 2,MEP Engineer,RFI-171,Sentinel Fire Protection,2026-07-23,RFI-195,Sentinel Fire Protection,2026-08-11,Closed,19,True,True
+Ceiling height conflict in Room 215,Architect,RFI-189,General Contractor (self-perform),2026-08-18,RFI-199,General Contractor (self-perform),2026-08-19,Closed,1,True,True
